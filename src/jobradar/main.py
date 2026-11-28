@@ -36,6 +36,7 @@ from jobradar.pipeline import Pipeline
 from jobradar.profile import Profile, load_profile
 from jobradar.scoring import JobScorer
 from jobradar.sources import SOURCES
+from jobradar.sources.itjobs import API_KEY_ENV as ITJOBS_API_KEY_ENV
 from jobradar.sources.linkedin_jd import JobDescriptionFetcher
 from jobradar.store import Store
 
@@ -97,7 +98,8 @@ def startup_message(settings: Settings, scorer: JobScorer | None) -> str:
 
 def main() -> None:
     settings = load_settings()
-    setup_logging(settings.log_path, secrets=(settings.telegram_bot_token, os.environ.get(API_KEY_ENV, "")))
+    secrets = (settings.telegram_bot_token, os.environ.get(API_KEY_ENV, ""), os.environ.get(ITJOBS_API_KEY_ENV, ""))
+    setup_logging(settings.log_path, secrets=secrets)
     signal.signal(signal.SIGTERM, _raise_system_exit)
     started_at = time.time()
 

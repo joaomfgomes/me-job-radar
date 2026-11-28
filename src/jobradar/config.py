@@ -23,6 +23,7 @@ from dotenv import load_dotenv
 from jobradar.llm import DEFAULT_MODEL
 from jobradar.models import SearchConfig
 from jobradar.sources import SOURCES
+from jobradar.sources.itjobs import API_KEY_ENV as ITJOBS_API_KEY_ENV
 
 
 @dataclass(frozen=True)
@@ -84,7 +85,7 @@ def build_searches(locations: list[dict], sources: dict[str, dict]) -> list[Sear
                 searches.append(SearchConfig(
                     name=f"{keyword} - {location['name']} ({source})",
                     keywords=keyword,
-                    location=query,
+                    location=str(query),  # ITJobs takes a numeric district id
                     source=source,
                     time_posted_seconds=spec.get("time_posted_seconds", 3600),
                     max_pages=spec.get("max_pages", 3),
@@ -112,6 +113,8 @@ def load_settings(config_path: str | Path = "config.yaml", env_path: str | Path 
     searches = build_searches(raw.get("locations") or [], sources)
     if not searches:
         raise RuntimeError(f"{config_path} defines no searches: it needs `locations` and `sources` with keywords.")
+    if any(s.source == "itjobs" for s in searches) and not os.environ.get(ITJOBS_API_KEY_ENV):
+        raise RuntimeError(f"{config_path} searches ITJobs.pt, but {ITJOBS_API_KEY_ENV} is not set in .env.")
 
     # Only keys that are present override the dataclass defaults.
     tuning = raw.get("pipeline") or {}

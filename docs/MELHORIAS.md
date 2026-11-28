@@ -83,8 +83,8 @@ As tabelas `location_prefs` e `custom_locations` continuam no teu
 
 1. **Faltam as APIs públicas dos sistemas de recrutamento** (Greenhouse, Lever, Ashby), que são estáveis e
    documentadas, ao contrário do LinkedIn.
-2. **ITJobs.pt como segunda fonte.** API oficial, gratuita com chave;
-   falta pedir a chave.
+2. ~~**ITJobs.pt como segunda fonte.**~~ Feito a 28 de novembro de 2026
+   (`sources/itjobs.py`). Falta ligá-la no `config.yaml`.
 
 ## Em aberto: operação
 
@@ -106,7 +106,7 @@ As tabelas `location_prefs` e `custom_locations` continuam no teu
 
 1. Preencher a experiência em falta no CV e correr `cv_ingest`.
 2. Deixar correr duas semanas e rever os limiares.
-3. Pedir a chave da ITJobs.pt e acrescentá-la como fonte.
+3. ~~Pedir a chave da ITJobs.pt e acrescentá-la como fonte.~~ Feito.
 4. Cópia de segurança do `state.db`.
 5. Registo de candidaturas e resultados, para calibrar a probabilidade.
 6. Conjunto de avaliação, antes de mexer em prompts ou trocar de modelo.

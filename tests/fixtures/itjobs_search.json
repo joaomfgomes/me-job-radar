@@ -1,0 +1,134 @@
+{
+ "total": 12,
+ "page": 1,
+ "limit": 3,
+ "query": "AI Engineer",
+ "results": [
+  {
+   "id": 519748,
+   "company": {
+    "id": 7723,
+    "name": "IT House - Global Business Solutions",
+    "logo": "https://static.itjobs.pt/images/companies/da/3fd/7723/logo.png",
+    "description": "The Window of Global Solutions for your business with the best IT talents.",
+    "address": null,
+    "phone": null,
+    "fax": null,
+    "url": "https://ithouse.pt",
+    "url_twitter": null,
+    "url_facebook": null,
+    "url_linkedin": null,
+    "slug": "it-house-global-business-solutions"
+   },
+   "companyId": 7723,
+   "title": "IT Operations & Application Support Engineer",
+   "body": "<p><strong>IT House</strong> is looking for an <strong>IT Operations &amp; Application Support Engineer</strong> for a direct placement with an end client in the Transport &amp; Logistics sector, located in <strong>Porto</strong>.</p><p><strong>Main Responsibilities</strong></p><ul><li>Ensure stable, secure and reliable operation of document management platforms and applications;</li><li>Monitor and resolve application incidents in production environments, analyzing system metrics, logs and performance indicators;</li><li>Drive IT operations improvement through automation, AI-supported monitoring and AIOps approaches;</li><li>Support deployments, releases and lifecycle management of containerized applications and platforms;</li><li>Provide second-level support for international users and branch offices, and participate in 24/7 on-call rotation;</li><li>Collaborate with development, architecture, infrastructure and business teams to ensure reliable service delivery;</li><li>Coordinate and implement operational changes, managing priorities and maintaining accurate documentation;</li><li>Leverage AI for incident monitoring, automated processes and operational efficiency.</li></ul><p><strong>Requirements</strong></p><ul><li>Vocational training or degree in Computer Science, Information Technology or a related field;</li><li>Several years of relevant professional experience in IT operations, IT application support or platform operations;</li><li>Proven knowledge of Windows and Linux environments, databases and container platforms;</li><li>Familiarity with monitoring, logging and reporting solutions (e.g. Grafana);</li><li>Knowledge of Microsoft SQL Server and/or PostgreSQL databases;</li><li>Strong analytical skills, structured problem-solving abilities and a service-oriented mindset;</li><li>Fluent in spoken and written English;</li><li>Willingness to participate in 24/7 on-call support rotation;</li><li>Strong interest in AI-supported automation and continuous improvement of IT operations.</li></ul><p><strong>Benefits</strong></p><ul><li>Direct integration into the end client's organization;</li><li>Contractual conditions aligned with the candidate's profile and experience;</li><li>Hybrid working model (Porto).</li></ul><p style=\"text-align: center;\">Para se candidatar a este anúncio, visite o <a href=\"https://www.itjobs.pt/oferta/519748/it-operations-application-support-engineer?src=api-fixture\">anúncio original no ITJobs</a>.</p>",
+   "ref": null,
+   "workModel": 2,
+   "salaryMin": null,
+   "salaryMax": null,
+   "locations": [
+    {
+     "id": "18",
+     "name": "Porto"
+    }
+   ],
+   "country": "PT",
+   "publishedAt": "2026-11-27 17:33:58",
+   "updatedAt": "2026-11-27 17:33:58",
+   "slug": "it-operations-application-support-engineer"
+  },
+  {
+   "id": 519584,
+   "company": {
+    "id": 7463,
+    "name": "Yonderland",
+    "logo": "https://static.itjobs.pt/images/companies/9f/0fd/7463/logo.png",
+    "description": "Yonderland is Europe’s largest premium outdoor retailer, offering the very best brands, expert services, and over 40 years’ experience to enable everyone to spend more moments outside.\r\n\r\nThe outdoors is exciting, relaxing, and inspiring. It is versatile and varied, providing a place to escape for some and the ultimate challenge for others. It’s unpredictable, unexpected, unbelievable. It’s a place to enjoy, to discover and protect, a place where memories are made. We want to share all this with our customers: inspiring, informing and helping them to make memories of their own.",
+    "address": null,
+    "phone": null,
+    "fax": null,
+    "url": "https://www.yonderland.com",
+    "url_twitter": null,
+    "url_facebook": null,
+    "url_linkedin": null,
+    "slug": "yonderland"
+   },
+   "companyId": 7463,
+   "title": "Senior Data Engineer",
+   "body": "<p><strong>ABOUT YONDERLAND</strong></p><p style=\"text-align:justify;\">We are convinced that outside is exciting, relaxing, and inspiring. It's versatile, for some it is a place to relax, for others it is the ultimate challenge. A place to enjoy and where big and small moments come together. It's a place to be discovered or recognized. But the outdoors can also be treacherous and unpredictable. Weather and terrain can surprise you. Our mission is to enable all people to spend inspiring and epic moments outside.</p><p style=\"text-align:justify;\">Yonderland is a European group of premium brands and retail concepts focused on outdoors. Including A.S. Adventure, Juttu, Bever, Cotswold, Snow+Rock, Runnersneed and Ayacucho. Yonderland runs over 190 shops in Belgium, Luxembourg, France, Great-Britain and The Netherlands and resides in Belgium. <a href=\"https://www.yonderland.com/\">https://www.yonderland.com/</a></p><p><strong>ABOUT THE JOB OPENING</strong></p><p><strong>WE ARE LOOKING FOR A SENIOR DATA ENGINEER TO JOIN OUR TEAM</strong></p><p style=\"text-align:justify;\">Our data platform runs on AWS with Snowflake, dbt and Airflow, feeding an analytics layer in Power BI, and it is moving toward higher volumes and streaming ingestion. As our Senior Data Engineer, you will build the core of this platform and lead the Data Engineering team technically. Your work will cover ingestion, processing and transformation - from the source systems through to the datasets and data products the business uses - along with the production code, distributed processing and infrastructure the pipelines run on, and the engineering standard the team works to. You report to the Head of Data &amp; AI.</p><p><strong>YOU WILL</strong></p><ul><li>Own ingestion, processing and transformation end to end, maintaining pipelines as software with version control, testing and deployment.</li><li>Engineer for scale, using distributed and parallel processing where it's needed and streaming ingestion where the use case calls for it.</li><li>Own the infrastructure the pipelines run on, managed as code, deployed and monitored.</li><li>Deliver documented, tested datasets and the semantic layer that analytics and reporting consume.</li><li>Work with Power BI specialists and analysts so data models match how the business consumes them.</li><li>Model data for reuse, shaped around how the business uses it, so more than one consumer can build on it.</li><li>Lead the Data Engineering team day to day - direction, code review, prioritization and mentoring.</li><li>Hold the team to standards for testing, modelling, deployment and infrastructure conventions through code review.</li><li>Build to the architecture and standards the architects set, and feedback where they need to change in practice.</li><li>Partner with operations and integration teams on how source data reaches the platform, including streaming and change data capture.</li></ul><p><strong>YOU HAVE</strong></p><ul><li>Senior data engineering experience on platforms running at high volume in production.</li><li>Experience leading or mentoring engineers and setting the standard for a team's output.</li><li>A software engineering background alongside analytics and data delivery experience.</li><li>Hands-on experience building and running data workloads on AWS.</li><li>Production-level Python and at least one other language, with code that is tested, reviewed and deployed through a pipeline.</li><li>Experience with a high-volume parallel processing engine such as Spark or Flink, including performance tuning at scale.</li><li>Terraform experience is required, since the role owns the infrastructure, its pipelines run on.</li><li>Experience with integration and ingestion patterns - APIs, events, streaming and change data capture from operational systems.</li><li>Strong SQL and dimensional modelling, dbt in production, a cloud warehouse (Snowflake preferred), and orchestration in Airflow or equivalent.</li><li>A disciplined engineering practice: Git-based workflow, CI/CD and automated testing.</li></ul><p><strong>BONUS QUALIFICATIONS</strong></p><ul><li>Experience with Power BI or another modern BI/semantic layer tool.</li><li>Experience with streaming platforms such as Kafka or Kinesis.</li><li>dbt or Snowflake certification.</li><li>Retail, e-commerce or supply chain domain experience.</li><li>Track record mentoring engineers into senior roles.</li></ul><p><strong>WE HAVE</strong></p><ul><li>An international environment with headquarters in Antwerp and offices in the Netherlands, UK and Portugal.</li><li>Our Porto office located at Lionesa Business Hub.</li><li>Full-time job + permanent contract.</li><li>Health insurance.</li><li>26 days of vacation.</li><li>Flexible work schedule and hybrid work model - 2 days per week at our office and 3 days working remotely.</li><li>Professional development opportunities.</li><li>Trainings.</li><li>Collaborative and inclusive work environment.</li><li>Team events like summer parties, Christmas events and much more!</li></ul><p>If this fits your career expectations apply now to <a href=\"mailto:jobs@example.com\">jobs@example.com</a> and speak to Susana - our HR Manager.</p><p style=\"text-align: center;\">Para se candidatar a este anúncio, visite o <a href=\"https://www.itjobs.pt/oferta/519584/senior-data-engineer?src=api-fixture\">anúncio original no ITJobs</a>.</p>",
+   "ref": null,
+   "workModel": 2,
+   "salaryMin": null,
+   "salaryMax": null,
+   "types": [
+    {
+     "id": "1",
+     "name": "Full-time"
+    }
+   ],
+   "contracts": [
+    {
+     "id": "2",
+     "name": "Permanent"
+    }
+   ],
+   "locations": [
+    {
+     "id": "18",
+     "name": "Porto"
+    }
+   ],
+   "country": "PT",
+   "publishedAt": "2026-11-23 13:42:19",
+   "updatedAt": "2026-11-23 13:42:19",
+   "slug": "senior-data-engineer"
+  },
+  {
+   "id": 519475,
+   "company": {
+    "id": 2947,
+    "name": "Adentis",
+    "logo": "https://static.itjobs.pt/images/companies/ad/8e8/2947/logo.png",
+    "description": "Com mais de 5 anos de existência a nível nacional, contamos com mais de 200 colaboradores com o nosso ADN e posicionamo-nos no mercado com 3 ofertas de serviço:\r\n•\tStrategy (Outsourcing, NeXel, Team as a Service, Tech Academies);\r\n•\tR&D (Estágios, POC, Laboratório Tecnológico);\r\n•\tNearshore.\r\n\r\nNa ADENTIS centramo-nos nas PESSOAS e é este o nosso salário emocional:\r\n•\tEquilíbrio entre a vida profissional e pessoal;\r\n•\tFlexibilidade na rotina organizacional;\r\n•\tBenefícios de saúde para colaboradores e familiares;\r\n•\tEventos Team Building;\r\n•\tProtocolo com mais de 300 parceiros;\r\n•\tFormação contínua através de um centro profissional de formação e certificação;\r\n•\tAcompanhamento e feedback contínuo através de um plano personalizado;\r\n•\tProgressão de carreira através de avaliações objetivas e diretas.",
+    "address": null,
+    "phone": null,
+    "fax": null,
+    "url": "https://adentis.pt/",
+    "url_twitter": null,
+    "url_facebook": null,
+    "url_linkedin": null,
+    "slug": "adentis"
+   },
+   "companyId": 2947,
+   "title": "AI Software Engineer",
+   "body": "<p>Com mais de 10 anos de existência a nível nacional, contamos com mais de 200 colaboradores com o nosso ADN e posicionamo-nos no mercado com 3 ofertas de serviço:</p><ul><li>Strategy (Outsourcing, Team as a Service, Tech Academies);</li><li>R&amp;D (Estágios, POC, Laboratório Tecnológico);</li><li>Nearshore.</li></ul><p>Na ADENTIS centramo-nos nas PESSOAS e é este o nosso salário emocional:</p><ul><li>Equilíbrio entre a vida profissional e pessoal;</li><li>Flexibilidade na rotina organizacional;</li><li>Benefícios de saúde para colaboradores e familiares;</li><li>Eventos <em>Team Building;</em></li><li>Protocolo com mais de 600 parceiros;</li><li>Formação contínua através de um centro profissional de formação e certificação;</li><li>Acompanhamento e <em>feedback</em> contínuo através de um plano personalizado;</li><li>Progressão de carreira através de avaliações objetivas e diretas.</li></ul><p><strong>IMPORTANTE:</strong> Exige-se fluência em português (falado e escrito) e autorização legal para trabalhar em Portugal.</p><p><strong>O que procuramos:</strong></p><ul><li>Licenciatura em Engenharia Informática, Data Science ou área similar;</li><li>Experiência profissional mínima de 3 anos no desenvolvimento de soluções baseadas em AI e Machine Learning;</li><li>Conhecimentos sólidos em desenvolvimento backend com .NET/C# e arquiteturas orientadas a serviços;</li><li>Experiência na conceção de soluções baseadas em RAG, pesquisa inteligente e processamento de informação;</li><li>Experiência na integração de modelos de AI em aplicações e ambientes produtivos através de APIs, pipelines e serviços escaláveis;</li><li>Forte interesse pelas mais recentes evoluções em Generative AI, LLMs e Agentic AI;</li><li>Utilização prática de ferramentas AI-powered para aceleração do desenvolvimento de software;</li><li>Excelente capacidade de colaboração, comunicação e resolução de problemas;</li><li>Excelente nível de inglês, falado e escrito (C1);</li><li>Disponibilidade para regime remoto.</li></ul><p>Se queres fazer parte de uma empresa <em>People First,</em> junta-te a nós.</p><p>We walk with you!</p><p>REF: OPO.ACD.AIE</p><p><em>Na Adentis defendemos a igualdade e valorizamos a diversidade. Criamos um ambiente seguro, diversificado e onde as oportunidades são iguais para todos os colaboradores!</em></p><p><em>Não discriminamos com base em idade, etnia, orientação sexual, género, deficiência ou qualquer fator que não seja o mérito.</em></p><p><em>Todas as candidaturas com competências para o cargo são bem-vindas!</em></p><br /><br /><a href=\"https://jobpage.cvwarehouse.com/ApplicationForm/AppForm?job=406196&amp;channel=ITJobs&amp;lang=pt-PT&amp;companyGuid=6ad00e65-ec33-4e2e-a3e7-2feea05a5923\">Candidate-se aqui</a><br /><p style=\"text-align: center;\">Para se candidatar a este anúncio, visite o <a href=\"https://www.itjobs.pt/oferta/519475/ai-software-engineer?src=api-fixture\">anúncio original no ITJobs</a>.</p>",
+   "ref": null,
+   "workModel": 1,
+   "salaryMin": null,
+   "salaryMax": null,
+   "types": [
+    {
+     "id": "1",
+     "name": "Full-time"
+    }
+   ],
+   "contracts": [
+    {
+     "id": "2",
+     "name": "Permanent"
+    }
+   ],
+   "locations": [
+    {
+     "id": "18",
+     "name": "Porto"
+    }
+   ],
+   "country": "PT",
+   "publishedAt": "2026-11-20 12:35:47",
+   "updatedAt": "2026-11-20 12:35:47",
+   "slug": "ai-software-engineer"
+  }
+ ]
+}
