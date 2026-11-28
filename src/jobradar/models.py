@@ -36,7 +36,7 @@ class SearchConfig:
 
     name: str
     keywords: str
-    location: str  # in the board's own format: free text on LinkedIn, a URL slug on Wellfound
+    location: str  # in the board's own format: free text on LinkedIn, a URL slug on Wellfound, a district id on ITJobs
     source: str = "linkedin"
     time_posted_seconds: int = 3600  # how far back to ask for
     max_pages: int = 3  # LinkedIn returns 10 results per page

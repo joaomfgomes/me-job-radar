@@ -1,6 +1,6 @@
 # me-job-radar
 
-Near-real-time job-posting alerts from LinkedIn and Wellfound, matched against
+Near-real-time job-posting alerts from LinkedIn, ITJobs.pt and Wellfound, matched against
 your CV by Claude and delivered to Telegram within minutes of a posting going
 live -- so you can apply while it's still fresh, and only hear about the ones
 worth opening. Every posting it reads also feeds a small market database:
@@ -32,12 +32,12 @@ config.yaml   profile.yaml   .env            state.db (SQLite, WAL)
 └──────────────────────────────────────────────────────────────┘
           │                    │                    │
           ▼                    ▼                    ▼
-  LinkedIn / Wellfound     Claude API        Telegram Bot API
-  (no login, no cookies)   (scoring)         (alerts + commands)
+  LinkedIn / ITJobs.pt     Claude API        Telegram Bot API
+  / Wellfound              (scoring)         (alerts + commands)
 ```
 
 No LinkedIn login, no cookies, no session -- so there's no account to get
-banned. See **Limitations & risks** for what that trade-off means.
+banned. ITJobs.pt is read through its official API, with a free key. See **Limitations & risks** for what that trade-off means.
 
 ### The evaluation cascade
 
@@ -51,7 +51,7 @@ the job through, labelled as not filtered, rather than silently swallowing it.
 | 1 | Prefilter (`prefilter.py`) | free | Title/employer dealbreakers, seniority terms above your ceiling |
 | 2 | Stated experience | free | Boards that state a years floor above `max_years_experience` + `years_stretch` |
 | 3 | Title score | 1 small Claude call | Roles that are plainly off-target (below `deep_score_threshold`) |
-| 4 | Description fetch (`sources/linkedin_jd.py`) | 1 request | Nothing -- a failed fetch alerts the job, labelled as not filtered |
+| 4 | Description fetch (`sources/linkedin_jd.py`) | 1 request (LinkedIn only; ITJobs.pt and Wellfound include it) | Nothing -- a failed fetch alerts the job, labelled as not filtered |
 | 5 | Language check (`lang_filter.py`) | free | Descriptions not written in a language you read |
 | 6 | Deep score | 1 Claude call | Years above your ceiling + `years_stretch`, not junior-appropriate, location does not fit `location_preferences`, or requirement coverage below `min_coverage_pct` |
 
@@ -121,7 +121,8 @@ to `claude-sonnet-5-5`.
    ```
 
    Then fill in `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` and, for scoring,
-   `ANTHROPIC_API_KEY` (a Claude API key, starting with `sk-ant-`).
+   `ANTHROPIC_API_KEY` (a Claude API key, starting with `sk-ant-`). To search
+   ITJobs.pt, also set `ITJOBS_API_KEY` (free, requested at itjobs.pt/api).
 
 4. **Configure your searches:**
 
@@ -253,7 +254,7 @@ every pull request ([ci.yml](.github/workflows/ci.yml)).
 
 ## Limitations & risks
 
-- **Not an official API.** Both boards are read through unauthenticated,
+- **Not an official API** (except ITJobs.pt). LinkedIn and Wellfound are read through unauthenticated,
   undocumented endpoints that can change or disappear without notice. The
   `JobSource` interface (`src/jobradar/sources/base.py`) exists so another
   source is a new class, not a rewrite.
@@ -307,6 +308,7 @@ src/jobradar/
 ├── logging_setup.py        # rotating, secret-redacting logging
 └── sources/
     ├── base.py             # JobSource protocol, RateLimitedError
+    ├── itjobs.py           # ITJobs.pt official API (needs ITJOBS_API_KEY)
     ├── linkedin.py         # LinkedIn guest search
     ├── linkedin_jd.py      # LinkedIn guest job description
     └── wellfound.py        # Wellfound (__NEXT_DATA__ Apollo cache)

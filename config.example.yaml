@@ -3,12 +3,14 @@
 
 # Every keyword of every board is searched in every location that board
 # covers. A location gives its query per board, in that board's own format:
-# free text on LinkedIn, a URL slug on Wellfound. Leave a board's key out to
-# skip that board for that location.
+# free text on LinkedIn, a URL slug on Wellfound, a district id on ITJobs.pt
+# (18 = Porto, 4 = Braga, 14 = Lisboa). Leave a board's key out to skip that
+# board for that location.
 locations:
   - name: "Porto"
     linkedin: "Porto, Portugal"
     wellfound: "porto"
+    itjobs: 18
 
 sources:
   linkedin:
@@ -28,6 +30,16 @@ sources:
       - "artificial-intelligence-engineer"
     # Wellfound keeps postings up for weeks, so a narrow window finds nothing.
     time_posted_seconds: 259200   # 3 days
+
+  itjobs:
+    # ITJobs.pt official API: free-text search, needs ITJOBS_API_KEY in .env.
+    # Each result includes the full description, so no extra request is made.
+    keywords:
+      - "AI Engineer"
+      - "Python"
+    # Postings stay up for weeks; a wide window is safe, seen jobs are skipped.
+    time_posted_seconds: 259200   # 3 days
+    max_pages: 2                  # 100 results per page
 
 # Everything below is optional; these are the defaults.
 pipeline:
